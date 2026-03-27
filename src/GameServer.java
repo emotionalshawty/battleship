@@ -10,12 +10,10 @@ public class GameServer {
         System.out.println("=== Servidor Enfonsar la Flota ===");
         System.out.println("Escoltant al port " + PORT + "...");
 
-        // ServerSocket amb reuseAddress per evitar TIME_WAIT en reinicis ràpids
         try (ServerSocket serverSocket = new ServerSocket()) {
             serverSocket.setReuseAddress(true);
             serverSocket.bind(new InetSocketAddress(PORT));
 
-            // Accepta UN ÚNIC client
             System.out.println("Esperant connexió...");
             try (Socket client = serverSocket.accept()) {
                 System.out.println("Client connectat: " + client.getInetAddress());
