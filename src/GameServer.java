@@ -35,9 +35,9 @@ public class GameServer {
 
         out.println(" Bienvenido a hundir la flota");
         out.println("S'ha colocat una flota de" + board.getTotalShips() + " vaixells");
-        out.println("Escriu ATTACK <col><fila>  (ex: ATTACK A5)");
-        out.println("Escriu BOARD per veure el tauler.");
-        out.println("IEscriu QUIT per sortir.");
+        out.println("Escriu attack <col><fila>  (ex: ATTACK A5)");
+        out.println("Escriu board per veure el tauler.");
+        out.println("IEscriu quit per sortir.");
 
         String line;
         while ((line = in.readLine()) != null) {
