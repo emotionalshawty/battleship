@@ -2,13 +2,9 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
-/**
- * Tauler de joc 10x10 per a Enfonsar la Flota.
- * Gestiona la col·locació aleatòria de vaixells i el registre d'atacs.
- */
+
 public class Board {
 
-    // ANSI colors for terminals that support them (PowerShell/IDEA do)
     private static final String RESET  = "\u001B[0m";
     private static final String YELLOW = "\u001B[33m";
     private static final String RED    = "\u001B[31m";
