@@ -43,7 +43,7 @@ public class GameClient {
             while (scanner.hasNextLine()) {
                 String input = scanner.nextLine().trim();
                 if (!input.isEmpty()) {
-                    out.println(input);
+                    out.println(input.toUpperCase()); // convierte en mayuscula, para que se pueda escribir en minuscula
                     try { Thread.sleep(150); } catch (InterruptedException ignored) {}
                 }
                 System.out.print("> ");
